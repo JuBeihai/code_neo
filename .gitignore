@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local models and generated artifacts
+models/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+
+# Experiment outputs
+shiyan*/
+outputs/
+runs/
+logs/
+*.npy
+
+# OS/editor files
+.DS_Store
+.vscode/
+.idea/

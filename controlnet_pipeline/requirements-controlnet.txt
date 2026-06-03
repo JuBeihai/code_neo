@@ -1,0 +1,11 @@
+accelerate
+datasets
+diffusers[torch]
+opencv-python
+opacus<1.5
+Pillow
+safetensors
+torch
+torchvision
+transformers
+xformers
